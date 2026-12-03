@@ -213,7 +213,7 @@ def _get_platform(ctx):
             if ctx.attr.version != "22.1.0":
                 fail(
                     "GraalVM has `aarch64` distributions for macOS starting with v22.1.0. " +
-                    "Please upgrade or use `amd64`."
+                    "Please upgrade or use `amd64`.",
                 )
             return "darwin-aarch64"
         return "darwin-amd64"
